@@ -12,3 +12,5 @@ ctrl u
 för att flyta 
 sedan för att ta bårt med rebase så 
 byter pick till drop och ctrol e 
+
+sen för att ta bort den utan rebase så tar man git reset HEAD~(2 Tillexämpel) sen far den bort
